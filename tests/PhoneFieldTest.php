@@ -10,7 +10,7 @@ class PhoneFieldTest extends SapphireTest
 {
     protected $usesDatabase = false;
 
-    protected $required_extensions = [];
+    protected static $required_extensions = [];
 
     public function TestDevBuild()
     {

@@ -153,9 +153,7 @@ class PhoneField extends DBVarchar
                 return $v;
             }
 
-            if (null === $countryCode) {
-                $countryCode = $this->Config()->default_country_code;
-            }
+            $countryCode ??= $this->Config()->default_country_code;
 
             if (str_starts_with((string) $v, '0')) {
                 $v = $this->literalLeftTrim($v, '0');
@@ -174,9 +172,7 @@ class PhoneField extends DBVarchar
     protected function removeCountryCode(?int $countryCode = null)
     {
         $v = $this->value;
-        if (null === $countryCode) {
-            $countryCode = $this->Config()->default_country_code;
-        }
+        $countryCode ??= $this->Config()->default_country_code;
 
         $v = $this->literalLeftTrim($v, '+');
         return $this->literalLeftTrim($v, $countryCode);

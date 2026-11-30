@@ -36,8 +36,6 @@ class PhoneField extends DBVarchar
 
     /**
      * how the user enters it is how they want it!
-     *
-     * @return string
      */
     public function Link(?int $countryCode = null): DBVarchar
     {
@@ -68,10 +66,7 @@ class PhoneField extends DBVarchar
     {
         $phoneNumber = 'tel:' . $this->getProperPhoneNumber($countryCode, true);
 
-        /** @var DBVarchar $var */
-        $var = DBVarchar::create_field('Varchar', $phoneNumber);
-
-        return $var;
+        return DBVarchar::create_field('Varchar', $phoneNumber);
     }
 
     /**
@@ -85,10 +80,7 @@ class PhoneField extends DBVarchar
     {
         $phoneNumber = 'tel:' . $this->getProperPhoneNumber($countryCode);
 
-        /** @var DBVarchar $var */
-        $var = DBVarchar::create_field('Varchar', $phoneNumber);
-
-        return $var;
+        return DBVarchar::create_field('Varchar', $phoneNumber);
     }
 
     /**
@@ -113,10 +105,7 @@ class PhoneField extends DBVarchar
     {
         $phoneNumber = 'callto:' . $this->getProperPhoneNumber($countryCode);
 
-        /** @var DBVarchar $var */
-        $var = DBVarchar::create_field('Varchar', $phoneNumber);
-
-        return $var;
+        return DBVarchar::create_field('Varchar', $phoneNumber);
     }
 
     /**

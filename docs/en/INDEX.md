@@ -47,3 +47,7 @@ Instead of `TelLink` you can also use `CallToLink`.  However, the `TelLink` is r
 see: https://stackoverflow.com/questions/1164004/how-to-mark-up-phone-numbers
 
 Also available
+
+## Outstanding issues (Silverstripe 6 review)
+
+- composer.json: suggest `innoweb/silverstripe-international-phone-number-field` (optional front-end support) not verified as Silverstripe 6 compatible, left in suggest - minor

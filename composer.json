@@ -19,15 +19,15 @@
     }
   ],
   "require": {
-    "silverstripe/framework": "^6.0"
+    "silverstripe/framework": "^6.3.10"
   },
-  "extra": [],
+  "extra": {},
   "autoload": {
     "psr-4": {
       "Sunnysideup\\PhoneField\\": "src/"
     }
   },
-  "suggests": {
+  "suggest": {
     "innoweb/silverstripe-international-phone-number-field": "front-end support for phone fields"
   }
 }
